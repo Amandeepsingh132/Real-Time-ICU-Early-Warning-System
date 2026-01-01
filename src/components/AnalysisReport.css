@@ -1,0 +1,112 @@
+.analysis-report {
+    padding: 16px;
+}
+
+.report-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 24px;
+}
+
+.header-title {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.header-title .icon {
+    font-size: 1.5rem;
+}
+
+.header-title h3 {
+    font-size: 1.1rem;
+    margin: 0;
+}
+
+.report-id {
+    font-size: 0.75rem;
+    color: var(--text-muted);
+}
+
+.report-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+    margin-bottom: 16px;
+}
+
+.stat-box {
+    background: var(--bg-tertiary);
+    border: 1px solid var(--border-color);
+    padding: 12px;
+    border-radius: var(--radius-md);
+    text-align: center;
+}
+
+.stat-label {
+    font-size: 0.7rem;
+    color: var(--text-muted);
+    text-transform: uppercase;
+    margin-bottom: 4px;
+}
+
+.stat-value {
+    font-size: 1.1rem;
+    font-weight: 700;
+    font-family: 'JetBrains Mono', monospace;
+}
+
+.stat-value.success {
+    color: var(--accent-success);
+}
+
+.stat-value.warning {
+    color: var(--accent-warning);
+}
+
+.stat-value.danger {
+    color: var(--accent-danger);
+}
+
+.drift-details {
+    margin-bottom: 20px;
+}
+
+.drift-details h4 {
+    font-size: 0.75rem;
+    color: var(--text-secondary);
+    margin-bottom: 8px;
+}
+
+.drift-pills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.drift-pill {
+    background: rgba(245, 158, 11, 0.1);
+    border: 1px solid rgba(245, 158, 11, 0.2);
+    padding: 4px 10px;
+    border-radius: 4px;
+    display: flex;
+    gap: 8px;
+    font-size: 0.7rem;
+}
+
+.drift-pill .feat {
+    color: var(--accent-warning);
+    font-weight: 600;
+}
+
+.health-message {
+    display: flex;
+    gap: 12px;
+    background: rgba(255, 255, 255, 0.03);
+    padding: 12px;
+    border-radius: var(--radius-md);
+    font-size: 0.8rem;
+    color: var(--text-secondary);
+    line-height: 1.5;
+}

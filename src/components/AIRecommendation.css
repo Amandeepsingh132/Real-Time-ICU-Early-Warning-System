@@ -1,0 +1,52 @@
+.ai-recommendation {
+    padding: 16px;
+    background: var(--bg-secondary);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-md);
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+}
+
+.ai-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 12px;
+    padding-bottom: 8px;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.header-left h3 {
+    font-size: 0.85rem;
+    font-weight: 700;
+    color: var(--accent-danger);
+    margin: 0;
+}
+
+.model-badge {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 0.65rem;
+    background: var(--bg-tertiary);
+    color: var(--text-muted);
+    padding: 3px 10px;
+    border-radius: 6px;
+    border: 1px solid var(--border-color);
+    font-weight: 600;
+}
+
+.ai-content {
+    margin-bottom: 0px;
+}
+
+.ai-content pre {
+    font-family: 'Inter', sans-serif;
+    white-space: pre-wrap;
+    word-wrap: break-word;
+    color: var(--text-primary);
+    line-height: 1.4;
+    font-size: 0.75rem;
+    margin: 0;
+}
+
+.ai-disclaimer {
+    display: none;
+}

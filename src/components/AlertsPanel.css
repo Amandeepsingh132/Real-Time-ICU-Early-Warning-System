@@ -1,0 +1,134 @@
+.alerts-panel {
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+}
+
+.alerts-panel.embedded {
+    border: none !important;
+    background: none !important;
+    box-shadow: none !important;
+    padding: 12px;
+}
+
+.alert-count {
+    background: var(--bg-tertiary);
+    color: var(--text-secondary);
+    width: 18px;
+    height: 18px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    font-size: 0.6rem;
+    font-weight: 700;
+    border: 1px solid var(--border-color);
+}
+
+.alerts-list {
+    overflow-y: auto;
+    margin-top: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    padding-right: 4px;
+}
+
+.alert-item {
+    background: var(--bg-tertiary);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-sm);
+    padding: 10px;
+    transition: all var(--transition-normal);
+}
+
+.alert-item:hover {
+    border-color: var(--text-muted);
+}
+
+.alert-item.high {
+    border-left: 3px solid var(--accent-danger);
+}
+
+.alert-item.medium {
+    border-left: 3px solid var(--accent-warning);
+}
+
+.alert-item.low {
+    border-left: 3px solid var(--accent-primary);
+}
+
+.alert-meta {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 6px;
+}
+
+.alert-frame {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 0.7rem;
+    color: var(--text-muted);
+}
+
+.alert-reason {
+    font-size: 0.8rem;
+    font-weight: 500;
+    color: var(--text-primary);
+    margin-bottom: 4px;
+}
+
+.alert-details {
+    display: flex;
+    gap: 12px;
+    font-size: 0.75rem;
+    color: var(--text-secondary);
+}
+
+.risk-score {
+    font-weight: 700;
+    color: var(--text-primary);
+}
+
+.alert-explanation {
+    margin-top: 12px;
+    padding-top: 12px;
+    border-top: 1px dashed var(--border-color);
+}
+
+.explanation-title {
+    font-size: 0.7rem;
+    text-transform: uppercase;
+    color: var(--text-muted);
+    margin-bottom: 8px;
+    font-weight: 700;
+}
+
+.factors-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+}
+
+.factor-pill {
+    background: var(--bg-secondary);
+    color: var(--text-secondary);
+    font-size: 0.65rem;
+    padding: 2px 8px;
+    border-radius: 4px;
+    border: 1px solid var(--border-color);
+    text-transform: capitalize;
+}
+
+.no-alerts {
+    text-align: center;
+    padding: 40px 20px;
+    color: var(--text-muted);
+}
+
+.check-icon {
+    font-size: 2rem;
+    color: var(--accent-success);
+    margin-bottom: 12px;
+    display: block;
+}

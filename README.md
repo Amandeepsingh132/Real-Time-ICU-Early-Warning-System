@@ -1,4 +1,6 @@
 # ICU Early Warning System
+![2026-01-1118-11-45online-video-cutter com-ezgif com-video-to-gif-converter](https://github.com/user-attachments/assets/8086844b-79aa-4c95-b4a9-aa5a05591ed6)
+
 
 An AI-powered ICU monitoring system that analyzes patient vital signs from video feeds using OCR and computer vision, machine learning risk prediction, and real-time alerting to provide early warnings for critical conditions.
 
